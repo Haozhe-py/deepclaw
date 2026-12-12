@@ -1,0 +1,6 @@
+# Runtime dependency of DeepClaw.
+#
+# The context manager itself uses only the Python standard library. The
+# OpenAI SDK is required by the agent layer because both OpenAIModel and
+# DeepSeekModel call an OpenAI-compatible Chat Completions endpoint.
+openai>=1.0.0

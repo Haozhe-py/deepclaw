@@ -1,3 +1,5 @@
+中文 | [English](https://github.com/Haozhe-py/deepclaw/blob/main/README.md)
+
 # 🦞 DeepClaw
 
 **无限上下文，从一个分支开始。**
@@ -130,7 +132,7 @@ DeepClaw 保留这种结构：
 ## 安装
 
 DeepClaw 需要 **Python 3.10 或更高版本**。唯一的运行时依赖是官方 `openai`
-SDK，DeepSeek 也通过其 OpenAI 兼容接口调用。
+SDK（`openai>=3.66.0`），DeepSeek 也通过其 OpenAI 兼容接口调用。
 
 ```bash
 pip install deepclaw-agent
@@ -551,6 +553,7 @@ deepclaw/
 ├── LICENSE
 ├── requirements.txt
 ├── setup.py
+├── MANIFEST.in
 └── src/
     └── deepclaw/
         ├── __init__.py

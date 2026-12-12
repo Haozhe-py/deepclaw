@@ -1,3 +1,5 @@
+English | [中文](https://github.com/Haozhe-py/deepclaw/blob/main/README_ZH.md)
+
 # 🦞 DeepClaw
 
 **Infinite context, one branch at a time.**
@@ -137,8 +139,8 @@ question
 ## Installation
 
 DeepClaw requires **Python 3.10 or newer**. Its only runtime dependency is the
-official `openai` SDK, which is also used for DeepSeek's OpenAI-compatible
-endpoint.
+official `openai` SDK (`openai>=3.66.0`), which is also used for DeepSeek's
+OpenAI-compatible endpoint.
 
 ```bash
 pip install deepclaw-agent
@@ -570,6 +572,7 @@ deepclaw/
 ├── LICENSE
 ├── requirements.txt
 ├── setup.py
+├── MANIFEST.in
 └── src/
     └── deepclaw/
         ├── __init__.py

@@ -15,8 +15,8 @@ Typical use::
     reply = model.generate([{"role": "user", "content": "Hello"}])
 
 The ``openai`` package is imported lazily, so importing DeepClaw stays cheap.
-Install it with ``pip install openai`` when a concrete OpenAI-compatible
-provider is used.
+DeepClaw declares ``openai>=3.66.0`` as a runtime dependency; for a manual
+install, use ``pip install "openai>=3.66.0"``.
 """
 
 from __future__ import annotations
@@ -490,8 +490,8 @@ class OpenAIModel(Model):
                 from openai import OpenAI
             except ImportError as exc:  # pragma: no cover - depends on install
                 raise ImportError(
-                    "OpenAIModel requires the optional 'openai' package; "
-                    "install it with 'pip install openai'."
+                    "OpenAIModel requires the 'openai' package; "
+                    "install it with 'pip install \"openai>=3.66.0\"'."
                 ) from exc
             client = OpenAI(
                 api_key=api_key,

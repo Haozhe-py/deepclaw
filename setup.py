@@ -51,7 +51,7 @@ setup(
     long_description_content_type="text/markdown",
     author="Haozhe Xu",
     maintainer="Haozhe Xu",
-    url="https://github.com/",
+    url="https://github.com/Haozhe-py/deepclaw/",
     license="MIT",
     license_files=("LICENSE",),
     keywords=[
@@ -67,7 +67,7 @@ setup(
     packages=find_packages(where="src"),
     include_package_data=True,
     python_requires=">=3.10",
-    install_requires=["openai>=1.0.0"],
+    install_requires=["openai>=3.66.0"],
     extras_require={
         "dev": [
             "build>=1.0.0",

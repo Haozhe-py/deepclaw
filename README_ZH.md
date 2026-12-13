@@ -8,7 +8,6 @@ DeepClaw 是一个以**树状上下文管理器**为核心的长上下文智能�
 越长的对话记录反复塞进提示词，而是把信息按主题存成节点，每轮只取当前真正需要
 的分支；需要更多细节时，模型还可以主动调用检索工具。
 
-![与 DeepSeek Harness 共创](https://img.shields.io/badge/%E4%B8%8E%20DeepSeek%20Harness-%E5%85%B1%E5%88%9B-5B4BFF?style=for-the-badge)
 
 > ### 🌱 与 DeepSeek Harness 共创
 >

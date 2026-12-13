@@ -211,7 +211,7 @@ Return one JSON object and nothing else:
    "协变导数" over "数学".
 4. You may include one broader parent topic when it helps the answer; put the
    specific subtopic first.
-5. Use the same language as the user.
+5. Always use Chinese keyword as it is shorter.
 6. Resolve pronouns and elliptical follow-ups using the recent topics.
 7. Do not return the whole question, generic words ("问题", "内容", "帮我"),
    or formatting instructions.
@@ -274,8 +274,7 @@ Return one JSON object and nothing else:
 9. Do not prefix segments with numbering, and do not include Markdown,
    quotation marks, backticks, sensitive personal data, or trailing
    punctuation.
-10. Use the same language as the user. If the user writes Chinese, use Chinese
-    topic names; if the user writes English, use English topic names.
+10. Always use Chinese topic name as it is shorter.
 11. Do not put the question or the answer's conclusion into the title; the
     title is a topic, not a sentence.
 12. If you are unsure about the parent category, choose the closest existing

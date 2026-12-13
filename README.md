@@ -16,7 +16,7 @@ model tools to look further when it must.
 > **DeepSeek Harness**, an agent runtime for long-running software work.
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-2ea44f.svg)](https://github.com/Haozhe-py/deepclaw/blob/main/LICENSE)
 [![Status](https://img.shields.io/badge/Status-alpha-orange.svg)](#project-status)
 
 ---
@@ -609,7 +609,7 @@ run, and free of external retrieval infrastructure.
 
 ## License
 
-MIT © 2026 Haozhe Xu. See [LICENSE](LICENSE).
+MIT © 2026 Haozhe Xu. See [LICENSE](https://github.com/Haozhe-py/deepclaw/blob/main/LICENSE).
 
 ---
 

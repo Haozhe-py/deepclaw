@@ -14,7 +14,7 @@ nodes enter a prompt and the model layer performs provider calls.
 
 from __future__ import annotations
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .agent import (
     DEFAULT_AGENT_PROMPT,

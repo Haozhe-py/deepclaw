@@ -9,7 +9,6 @@ manager**. Instead of replaying an ever-growing transcript, it stores knowledge
 as topic nodes, retrieves only the branches a turn actually needs, and gives the
 model tools to look further when it must.
 
-![Created with DeepSeek Harness](https://img.shields.io/badge/Created%20with-DeepSeek%20Harness-5B4BFF?style=for-the-badge)
 
 > ### 🌱 Created with DeepSeek Harness
 >
